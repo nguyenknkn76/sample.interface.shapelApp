@@ -1,0 +1,873 @@
+/* 
+logo 
+text color 0f0a0f
+sp-o 0db14b
+*/
+
+*
+{
+    box-sizing: border-box;
+}
+li
+{
+    list-style: none;
+}
+a
+{
+    text-decoration: none;
+}
+
+/* ! =================================== HEADER  ================================= */
+.header nav{
+    display: flex;
+    background-color: red;
+}
+
+.logo{
+    margin-top: 27px;
+    display: flex;
+    align-items: center;
+}
+
+.logo img{
+    width: 100%; max-width: 142px;
+    height: 48px;
+}
+.nav{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    padding-left: 0%;
+}
+.top-nav{
+    margin: 0px;
+}
+.top-nav li{
+    display: inline-block;
+    margin-top: 40px;
+    margin-left: 60px; 
+}
+#top-nav-first-child {
+    margin-left: 0px;
+}
+#top-nav-last-child{
+    margin-right: 165px;
+}
+
+.top-nav li a{
+    font-size: 14px;
+    text-transform: unset;
+    color: #414045;
+    letter-spacing: 2px;
+    font-weight: 600;
+    line-height: 22,4px;
+}
+.top-nav li a:hover
+{
+    font-size: 14px;
+    text-transform: unset;
+    color: #0DB14B;
+    letter-spacing: 2px;
+    font-weight: 400;
+    line-height: 22,4px;
+}
+
+/* !=================================== PROMO BANNER ============================ */
+#promo-banner{
+    margin-top: 52px;
+}
+.banner-pack{
+    padding-top: 123px;
+}
+.sp-item-name{
+    width: 100%; max-width: 279px;
+    height: 19px;
+}
+.sp-item-name p{
+    font-size: 18px;
+    letter-spacing: 2.5px;
+    line-height: 18px;
+    font-weight: 600;
+    color: #66666D;
+    font-family:"Montserrat", sans-serif;
+    text-transform: uppercase;
+    /* padding-top: 123px; */
+
+}
+
+.sp-item-ads{
+    width: 100%; max-width: 547px;
+    height: 124px;
+    margin-top: 28px;
+}
+.sp-item-ads p{
+    font-size: 48px;
+    font-family: "Montserrat", sans-serif;
+    color:#66666D ;
+    font-weight: 600;
+    line-height: 62,4px;
+}
+
+.sp-item-ads p span{
+    color: #0DB14B;
+}
+.sp-item-des{
+    margin-top: 28px;
+    width: 100%; max-width: 475px;
+    height: 85px;
+}
+.sp-item-des p{
+    color: #414045;
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 25,6px;
+}
+.btn-see-more{
+    margin-top: 36px;
+    /* width: 100%; max-width: 160px;
+    height: 48px; */
+}
+
+
+.btn-see-more button{
+    background-color: #FF7A2F; /* Màu nền của nút */
+    color: white; /* Màu chữ */
+    text-align: center; /* Căn giữa chữ theo chiều ngang */
+    padding: 10px 20px; /* Khoảng cách từ chữ đến mép nút */
+    border: none; /* Không viền */
+    border-radius: 129px; /* Bo góc */
+    font-size: 16px; /* Kích thước chữ */
+    width: 100%; max-width: 160px;
+    height: 48px;
+    font-weight: 600px;
+    line-height: 22,4px;
+}
+
+
+.sp-item-img img {
+    width: 100%; max-width: 597px;
+    height: 599px;
+    /* rotate: -180; */
+}
+/* !=================================== SHOP CATEGORIES ============================ */
+.shop-cats-header{
+    margin-top: 120px;
+    
+}
+/* .shop-cats-header{
+    height: 58px;
+    width: 100%; max-width: 409px;
+} */
+.shop-cats-header h2
+{
+    font-family: "Montserrat", sans-serif;
+    color: #1C1E1F;
+    letter-spacing: 10%;
+    font-size: 36px;
+    text-transform: uppercase;
+    text-align: center;
+    font-weight: 600;
+    line-height: 57,6px;
+}
+.shop-cats-item-img{
+    margin-top: 60px;
+    margin-right: 30px;
+}
+.shop-cats-item-img:last-child{
+    margin-top: 60px;
+}
+
+.shop-cats-item-img img{
+    height: 255px;
+width: 100%; max-width: 255px;
+}
+.shop-cats-item-name{
+    margin-top: 8px;
+    height: 24px;
+    width: 100%; max-width: 255px;
+}
+
+.shop-cats-item-name p {
+    color: #1C1E1F;
+    text-align: center;
+    font-size: 20px;
+    font-family: "Montserrat",sans-serif;
+    font-weight: 600;
+    line-height: 24,38px;
+}
+
+/* ! =================================== BEST SELLER =================================== */
+#best-seller {
+    margin-top: 144px;
+}
+.margin-item{
+    margin-top: 100px;
+}
+#best-seller h2{
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    text-transform: uppercase;
+    font-size: 36px;
+    letter-spacing: 10%;
+    font-weight: 600;
+    line-height: 57,6px;
+    text-align: center;
+}
+
+.best-seller-title{
+    height: 282px;
+    width: 100%; max-width: 58px;
+}
+.best-seller-img {
+    margin-top: 60px;
+}
+
+.best-seller-img img{
+    height: 399px;
+    width: 100%; max-width: 399px;
+}
+.item-info{
+    margin-top: 95px;
+}
+
+.tier{
+    width: 100%; max-width: 95px;
+    height: 30px;
+    background-color: #414045;
+    border-radius: 5px;
+    /* text-align: center; */
+    padding-top: 6px;
+    font-weight: 600;
+    line-height: 14,4px;
+}
+
+.tier p {
+    font-size: 12px;
+    /* align-items: center; */
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    color: #FFFFFF;
+    
+}
+
+.title{
+    width: 100%; max-width: 400px;
+    height: 72px;
+    margin-top: 29px;
+}
+.title p {
+    color: #1C1E1F;
+    text-align: start;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    line-height: 36,4px;
+    font-size: 28px;
+
+}
+
+.react{
+    display: flex;
+    width: 100%; max-width: 234.77px;
+    height: 23px;
+    margin-top: 11px;
+}
+.votes{
+    justify-content: start;
+    padding-right: 25px;
+    border-right: solid 1px #C9C9CC;
+}
+.review{
+    justify-content: end;
+    padding-left: 25px;
+}
+.review p{
+    color: #66666D;
+    align-items: center;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22,4px;
+}
+.votes i {
+    color: #FF7A2F;
+    width: 100%; max-width: 16px;
+    height: 16px;
+}
+.price{
+    display: flex;
+    margin-top: 24px;
+}
+.old-price{
+    justify-content: start;
+    margin-right: 17px;
+}
+.new-price{
+    justify-content: end;
+}
+
+.old-price p{
+    color: #0DB14B;
+    font-size: 20px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    line-height: 23px;
+}
+
+.new-price del{
+    color: #66666D;
+    font-size: 14px;
+    font-family: "Montserrat", sans-serif;
+    align-items: center;
+    font-weight: 400;
+    line-height: 22,4px;
+}
+
+.save{
+    margin-top: 8px;
+    height: 22px;
+    width: 100%; max-width: 169px;
+}
+.save p{
+    font-size: 14px;
+    align-items: center;
+    font-family: "Montserrat", sans-serif;
+    color: #1C1E1F;
+    font-weight: 400;
+    line-height: 22,4px;
+}
+
+.save p strong{
+    font-size: 14px;
+    align-items: center;
+    font-family: "Montserrat", sans-serif;
+    color: #1C1E1F;
+    font-weight: 600;
+    line-height: 22,4px;
+}
+
+.btn-see-detail{
+    margin-top: 42px;
+}
+.btn-see-detail button{
+    background-color: #FF7A2F; /* Màu nền của nút */
+    padding: 10px 20px; /* Khoảng cách từ chữ đến mép nút */
+    border: none; /* Không viền */
+    border-radius: 129px; /* Bo góc */
+    font-size: 16px; /* Kích thước chữ */
+    width: 100%; max-width: 160px;
+    height: 48px;
+
+    color: white; /* Màu chữ */
+    font-size: 14px;
+    font-family: "Montserrat", sans-serif;
+    text-align: center; /* Căn giữa chữ theo chiều ngang */
+}
+/* !=============================== CLIENT REVIEW ==================================== */
+#client-review {
+    background-color: #F2F4F6;
+    margin-top: 120px;
+    height: 420px;
+}
+.client-review-img img{
+    margin-top: 40px;
+    height: 350px;
+    width: 100%; max-width: 350px;
+}
+
+.client-icon{
+    margin-top: 85px;
+}
+.client-icon img{
+    width: 100%; max-width: 65px;
+    height: 65px;
+    border: 2px #FFFFFF;
+    border-radius: 180px;
+}
+.sus-dad{
+    display: flex;
+    /* margin-bottom: 72px; */
+}
+.sus{
+    justify-content: start;
+    padding: 0px;
+    height: fit-content;
+    width: 100%; max-width: fit-content;
+}
+.sp-label {
+    justify-content: end;
+}
+.sp-label p{
+    color: #0DB14B;
+    font-size: 50px;
+} /*! can use another label awesome font*/
+.client-name{
+    width: 100%; max-width: 250px;
+    height: 38px;
+}
+
+.client-vote{
+    width: 100%; max-width: 104,77px;
+    height: 16px;
+}
+.client-vote i{
+    color: #FF7A2F;
+    width: 100%; max-width: 16px;
+    height: 16px;
+}
+.client-name p {
+    color: #1C1E1F;
+    /* text-align: center; */
+    font-size: 24px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    line-height: 38,4px;
+}
+.client-comment{
+    width: 100%; max-width: 540px;
+    height: 104px;
+    /* margin-top: 17px; */
+    margin-bottom: 72px;
+}
+
+.client-comment p {
+    color: #414045;
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 25,4px;
+}
+/* ! =================================== SIGN UP SECTION ===================================*/
+#signup-part{
+    height: 338px;
+}
+.signup-title{
+    width: 100%; max-width: 498px;
+    height: 45px;
+    margin-top: 108px;
+}
+.signup-title h3{
+    color: #000000;
+    font-family: "Montserrat", sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 44,8px;
+}
+.signup-invite{
+    width: 100%; max-width: 492px;
+    height: 52px;
+    margin-top: 16px;
+}
+.signup-invite p{
+    color: #000000;
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 25,6px;
+}
+.signup-form{
+    display: flex;
+    margin-top: 16px;
+}
+.signup-input{
+    justify-content: start;
+    margin-right: 30px;
+}
+.signup-button{
+    justify-content: end;
+}
+.signup-input input{
+    border: #C9C9CC solid 1px;  
+    border-radius: 42px;
+    width: 100%; max-width: 349px;
+    height: 48px;
+    text-align: center;
+}
+.signup-input input::placeholder{
+    color: #66666D;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22,4px;
+}
+.signup-button button{
+    background-color: #FF7A2F; /* Màu nền của nút */
+    color: white; /* Màu chữ */
+    text-align: center; /* Căn giữa chữ theo chiều ngang */
+    padding: 10px 20px; /* Khoảng cách từ chữ đến mép nút */
+    border: none; /* Không viền */
+    border-radius: 129px; /* Bo góc */
+    font-size: 16px; /* Kích thước chữ */
+    width: 100%; max-width: 160px;
+    height: 48px;
+}
+
+
+/* ! =================================== FOOTER ===================================*/
+footer{
+    background-color: #17A04B;
+}
+.zero-img{
+    margin-top: 52px;
+}
+.zero-img img{
+    width: 100%; max-width: 142px;
+    height: 48px;
+}
+/* .zero-img img{
+
+} */
+.zero-p{
+    width: 100%; max-width: 108px;
+    height: 26px;
+    margin-top: 32px    ;
+}
+.zero-p p{
+    color: #FFFFFF;
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 25,6px;
+}
+.icon-group{
+    width: 100%; max-width: 129px;
+    height: 24px;
+    margin-top: 16px;
+}
+.icon-group i{
+    color: #FFFFFF;
+    width: 100%; max-width: 20px;
+    height: 20px;
+}
+.icon-group i:last-child{
+    height: 16px;
+}
+
+.end-footer-footer{
+    background-color: #159345;
+}
+
+.first-column{
+    width: 100%; max-width: 76px;
+    height: 124px;
+    gap: 26px;
+    /* margin-left: 332px; */
+    margin-top: 55px;
+}
+.first-column ul li{
+    height: 22px;
+    color: #FFFFFF;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22,4px;
+}
+.second-column{
+    width: 100%; max-width: 200px;
+    height: 208px;
+    margin-top: 55px;
+    /* margin-left: 86px; */
+}
+.second-column ul li{
+    height: 22px;
+    color: #FFFFFF;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22,4px;
+}
+
+
+.pos{
+    display: flex;
+    margin-top: 65px;
+}
+.pos .pos-i{
+    justify-content: start;
+    margin-right: 16px;
+    color: #FFFFFF;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22,4px;
+
+}
+.pos .pos-p{    
+    justify-content: end;
+    color: #FFFFFF;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22,4px;
+}
+.mail{
+    display: flex;
+}
+.mail .mail-i{
+    justify-content: start;
+    margin-right: 16px;
+    color: #FFFFFF;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22,4px;
+    
+}
+.mail .mail-p{
+    justify-content: end;
+    color: #FFFFFF;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22,4px;
+}
+/* .end-footer{
+    width: 100%; max-width: 336px;
+    height: 24px;
+    align-items: center;
+} */
+.end-footer-footer p{
+    color: #FFFFFF;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: center;
+}
+.first-column ul li{
+    margin-top: 29px;
+}
+.first-column ul li:first-child{
+    margin-top: 0;
+}
+.second-column ul li{
+    margin-top: 29px;
+}
+.second-column ul li:first-child{
+    margin-top: 0;
+}
+.third-column ul li{
+    margin-top: 29px;
+}
+.third-column ul li:first-child{
+    margin-top: 0;
+}
+.margin-top-footer{
+    margin-top: 29px;
+}
+button:hover
+{
+    background-color: #0DB14B; /* Màu nền của nút */
+    color: white; /* Màu chữ */
+    text-align: center; /* Căn giữa chữ theo chiều ngang */
+    padding: 10px 20px; /* Khoảng cách từ chữ đến mép nút */
+    border: none; /* Không viền */
+    border-radius: 129px; /* Bo góc */
+    font-size: 16px; /* Kích thước chữ */
+    width: 100%; max-width: 160px;
+    height: 48px;
+    font-weight: 600px;
+    line-height: 22,4px;
+}
+/* ! ===================================RESPONSIVE FOR MOBILE DEVICE ========================== */
+/* ! ===================================RESPONSIVE FOR MOBILE DEVICE ========================== */
+/* ! ===================================RESPONSIVE FOR MOBILE DEVICE ========================== */
+/* ! ===================================RESPONSIVE FOR MOBILE DEVICE ========================== */
+/* ! ===================================RESPONSIVE FOR MOBILE DEVICE ========================== */
+
+@media screen and (max-width: 768px) {
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      
+      /* Set base font size */
+      html {
+        font-size: 16px;
+      }
+      
+      /* Set width: 100%; max-width for the entire website */
+      body {
+        width: 100%; max-width: 100%;
+      }
+      
+      /* Container for sections */
+      .container {
+        padding: 1rem;
+      }
+      
+      /* Header section */
+      header {
+        background-color: #f0f0f0;
+      }
+      
+      /* Navigation bar */
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 0;
+      }
+      
+      /* Navigation list */
+      .nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+      
+      /* Navigation list items */
+      .nav li {
+        display: inline-block;
+        margin-right: 1rem;
+      }
+      
+      /* Navigation links */
+      .nav a {
+        text-decoration: none;
+        color: #333;
+      }
+      
+      /* Logo */
+      .logo {
+        flex: 1;
+      }
+      
+      /* Promo banner section */
+      #promo-banner {
+        background-color: #f5f5f5;
+        padding: 2rem 0;
+      }
+      
+      /* Promo banner row */
+      .row {
+        display: flex;
+        flex-wrap: wrap;
+      }
+      
+      /* Promo banner columns */
+      .col-md-6 {
+        width: 100%; max-width: 50%;
+        padding: 1rem;
+      }
+      
+      /* Promo banner image */
+      .sp-item-img img {
+        width: 100%; max-width: 100%;
+      }
+      
+      /* Shop categories section */
+      #shop-categories {
+        padding: 2rem 0;
+      }
+      
+      /* Shop categories header */
+      .shop-cats-header {
+        text-align: center;
+        margin-bottom: 1rem;
+      }
+      
+      /* Shop categories items */
+      .shop-cats-item {
+        width: 100%; max-width: 25%;
+        text-align: center;
+        margin-bottom: 1rem;
+      }
+      
+      /* Shop categories item image */
+      .shop-cats-item-img img {
+        width: 100%; max-width: 100%;
+      }
+      
+      /* Best seller section */
+      #best-seller {
+        padding: 2rem 0;
+      }
+      
+      /* Best seller title */
+      .bestseller-title {
+        text-align: center;
+        margin-bottom: 1rem;
+      }
+      
+      /* Best seller items */
+      .best-seller-img,
+      .item-info {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 1rem;
+      }
+      
+      /* Best seller item image */
+      .best-seller-img img {
+        width: 100%; max-width: 100%;
+      }
+      
+      /* Best seller item info */
+      .item-info {
+        width: 100%; max-width: 100%;
+        padding: 1rem;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+      }
+      
+      /* Best seller item tier */
+      .tier p {
+        font-weight: bold;
+        margin-bottom: 0.5rem;
+      }
+      
+      /* Best seller item title */
+      .title p {
+        margin-bottom: 0.5rem;
+      }
+      
+      /* Best seller item ratings */
+      .react {
+        margin-bottom: 0.5rem;
+      }
+      
+      .react .fa-star {
+        color: orange;
+      }
+      
+      /* Best seller item reviews */
+      .review p {
+        margin: 0;
+      }
+      
+      /* Best seller item price */
+      .price {
+        margin-bottom: 0.5rem;
+      }
+      
+      .price .old-price,
+      .price .new-price {
+        display: inline-block;
+      }
+      
+      .price .new-price {
+        text-decoration: line-through;
+        margin-right: 0.5rem;
+      }
+      
+      /* Best seller item discount */
+      .save p {
+        font-weight: bold;
+        margin: 0;
+      }
+      
+      /* Best seller item see detail button */
+      .btn-see-detail button {
+        background-color: #333;
+        color: white;
+        padding: 0.5rem 1rem;
+        border: none;
+      
+    }
+    
+}
+    /* Reset default styles */
+

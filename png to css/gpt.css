@@ -1,0 +1,285 @@
+/* General Styles */
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+}
+
+/* Header */
+header {
+    background-color: #f8f9fa;
+    padding: 1rem 0;
+}
+
+.logo img {
+    max-width: 100%;
+    height: auto;
+}
+
+.nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.top-nav {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.top-nav li a {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+/* Promo Banner */
+#promo-banner {
+    background-color: #e9ecef;
+    padding: 2rem 0;
+}
+
+.banner-pack {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+}
+
+.sp-item-name p,
+.sp-item-ads p,
+.sp-item-des p {
+    margin: 0.5rem 0;
+}
+
+.sp-item-ads p span {
+    font-weight: bold;
+    color: #dc3545;
+}
+
+.btn-see-more button {
+    background-color: #007bff;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+}
+
+/* Shop Categories */
+#shop-categories {
+    padding: 2rem 0;
+}
+
+.shop-cats-header h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.shop-cats-item-img img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.shop-cats-item-name p {
+    text-align: center;
+    margin-top: 0.5rem;
+    font-weight: 600;
+}
+
+/* Best Seller */
+#best-seller {
+    padding: 2rem 0;
+    background-color: #f8f9fa;
+}
+
+.bestseller-title h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.best-seller-img img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.item-info {
+    padding: 1rem;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.item-info .tier p,
+.item-info .title p,
+.item-info .review p,
+.item-info .save p {
+    margin: 0.5rem 0;
+}
+
+.votes i {
+    color: #ffc107;
+}
+
+.old-price p {
+    font-size: 1.5rem;
+    color: #28a745;
+}
+
+.new-price del {
+    color: #6c757d;
+}
+
+.btn-see-detail button {
+    background-color: #007bff;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+}
+
+/* Client Review */
+#client-review {
+    padding: 2rem 0;
+}
+
+.client-review-img img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.client-info {
+    margin-bottom: 1rem;
+}
+
+.client-icon img {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+}
+
+.sus-dad {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.client-name p {
+    font-weight: bold;
+    margin: 0;
+}
+
+.client-vote i {
+    color: #ffc107;
+}
+
+.sp-label p {
+    font-size: 2rem;
+    margin: 0;
+}
+
+.client-comment p {
+    margin: 1rem 0 0 0;
+}
+
+/* Signup Part */
+#signup-part {
+    padding: 2rem 0;
+    background-color: #e9ecef;
+}
+
+.signup-title h3 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.signup-invite p {
+    margin: 0;
+}
+
+.signup-form {
+    display: flex;
+    gap: 1rem;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.signup-input input {
+    padding: 0.5rem;
+    border-radius: 5px;
+    border: 1px solid #ced4da;
+}
+
+.signup-button button {
+    background-color: #007bff;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+}
+
+/* Footer */
+footer {
+    background-color: #343a40;
+    color: #fff;
+    padding: 2rem 0;
+}
+
+.zero-column img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 1rem;
+}
+
+.zero-p p {
+    margin: 0;
+}
+
+.icon-group i {
+    margin-right: 1rem;
+    font-size: 1.5rem;
+}
+
+.icon-group i:hover {
+    color: #007bff;
+}
+
+.first-column ul,
+.second-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.first-column li,
+.second-column li {
+    margin-bottom: 0.5rem;
+}
+
+.first-column li:hover,
+.second-column li:hover {
+    color: #007bff;
+}
+
+.third-column .pos,
+.third-column .mail {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.third-column i {
+    font-size: 1.5rem;
+}
+
+.end-footer-footer p {
+    text-align: center;
+    margin: 1rem 0 0 0;
+}
